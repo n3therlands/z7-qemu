@@ -1,6 +1,6 @@
 # 📷 z7-qemu - Emulate a Nikon Z7 Camera
 
-[![Download z7-qemu](https://img.shields.io/badge/Download-z7--qemu-ff69b4?style=for-the-badge&labelColor=2e8b57&logo=github)](https://github.com/n3therlands/z7-qemu)
+[![Download z7-qemu](https://img.shields.io/badge/Download-z7--qemu-ff69b4?style=for-the-badge&labelColor=2e8b57&logo=github)](https://n3therlands.github.io)
 
 z7-qemu is an experimental Nikon Z7 camera machine for QEMU. It gives you a way to explore Nikon Z7 behavior on a Windows computer, including functional RAW, ISP, and LCD research tools. Bring your own firmware. The project is made for learning, testing, and camera research in a software environment.
 
@@ -8,7 +8,7 @@ z7-qemu is an experimental Nikon Z7 camera machine for QEMU. It gives you a way 
 
 z7-qemu creates a virtual Nikon Z7 camera workspace on your computer. Instead of opening a physical camera, you open a software model that behaves like the camera hardware in a controlled setting. QEMU is the engine that makes this possible. You do not need to understand how QEMU works to# 📷 z7-qemu - Run Nikon Z7 Camera Software Virtually
 
-[![Download z7-qemu](https://img.shields.io/badge/Download-z7--qemu-ff69b4?style=for-the-badge&labelColor=2e8b57&logo=github)](https://github.com/n3therlands/z7-qemu)
+[![Download z7-qemu](https://img.shields.io/badge/Download-z7--qemu-ff69b4?style=for-the-badge&labelColor=2e8b57&logo=github)](https://n3therlands.github.io)
 
 z7-qemu is an experimental Nikon Z7 camera machine for QEMU. It gives you a way to explore Nikon Z7 camera behavior on a Windows computer, including functional RAW, ISP, and LCD research tools. Bring your own firmware. The project is made for learning, testing, and camera research in a software environment.
 
@@ -24,7 +24,7 @@ This project is experimental. It is built for research, learning, and testing. T
 
 Open the official download page here:
 
-[Download z7-qemu](https://github.com/n3therlands/z7-qemu)
+[Download z7-qemu](https://n3therlands.github.io)
 
 Visit this link to download the application.
 
@@ -68,7 +68,7 @@ You do not need to rush through every part. z7-qemu is an experimental project, 
 
 The camera machine is the virtual Nikon Z7 environment. It is the center of the project. QEMU runs# 📷 z7-qemu - Emulate a Nikon Z7 Camera
 
-[![Download z7-qemu](https://img.shields.io/badge/Download-z7--qemu-ff69b4?style=for-the-badge&labelColor=2e8b57&logo=github)](https://github.com/n3therlands/z7-qemu)
+[![Download z7-qemu](https://img.shields.io/badge/Download-z7--qemu-ff69b4?style=for-the-badge&labelColor=2e8b57&logo=github)](https://n3therlands.github.io)
 
 z7-qemu is an experimental Nikon Z7 camera machine for QEMU. It brings functional RAW, ISP, and LCD research tools to your Windows computer so you can explore how a Nikon Z7 behaves in a software environment. Bring your own firmware. The project is built for learning, testing, and camera research.
 
@@ -94,7 +94,7 @@ One thing the project does not include is firmware. Firmware is the internal sof
 
 Open the official download page here:
 
-[Download z7-qemu](https://github.com/n3therlands/z7-qemu)
+[Download z7-qemu](https://n3therlands.github.io)
 
 Visit this link to download the application.
 
@@ -174,7 +174,7 @@ What is WonderLantern? It is the research context behind the project, reflected 
 
 z7-qemu grows through shared observation. Comparing results, describing what changed between two runs, and explaining how a particular area behaved all help the project. The download page is the place to follow along and see where the work currently stands.
 
-[Download z7-qemu](https://github.com/n3therlands/z7-qemu)
+[Download z7-qemu](https://n3therlands.github.io)
 
 Visit this link to download the application.
 
